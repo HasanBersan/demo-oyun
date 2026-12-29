@@ -6,7 +6,7 @@
 
 Haritalarda isteğe bağlı event işaretleri belirir. Eventleri tamamlayarak altın, Ruh Taşı, karakterler, oyun modları ve Kalıntılar kazanırsın.
 
-> **v0.7.0 test sürümü:** ilerlemen sıfırlanmaz. 5 harfli oda koduyla internetten co-op, yeni harita **Kanlı Katedral**, her haritaya kendi arazisi, düşmanları ve son bossu, süper silahlar (**Altın Örs**), Arkana kartları, yeniden tasarlanan 7 aktif yetenek ve baştan yapılan menüler.
+> **v0.7.1 test sürümü:** ilerlemen sıfırlanmaz. Ölünce **Azrail'le pazarlık**, **Lanetli Çark**, kumar masası, baştan çizilen 20 karakter ve komik kostümleri, baştan kurgulanan 12 event, co-op'ta arkadaşını fırlatma ve omzuna çıkma, 20 Arkana kartı ve 33 silahın yeni dengesi.
 >
 > **Bilinen sınırlamalar:** Oda koduyla bağlantı iki ayrı evden henüz denenmedi. macOS paketi ad-hoc imzalı; ilk açılışta sağ tık → **Aç** gerekebilir.
 
@@ -18,7 +18,7 @@ Haritalarda isteğe bağlı event işaretleri belirir. Eventleri tamamlayarak al
 
 ## 📥 İndir ve kur
 
-**[👉 Blood & Chain v0.7.0 test sürümünü indir](https://github.com/HasanBersan/demo-oyun/releases/tag/v0.7.0)**
+**[👉 Blood & Chain v0.7.1 test sürümünü indir](https://github.com/HasanBersan/demo-oyun/releases/tag/v0.7.1)**
 
 Release sayfasındaki **Assets** bölümünden işletim sistemine uygun ZIP dosyasını indir.
 
